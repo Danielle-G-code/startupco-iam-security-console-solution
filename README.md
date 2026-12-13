@@ -1,9 +1,7 @@
-# startupco-iam-security-console-solution
 # AWS IAM Security Remediation: Eliminating Shared Root Access for a 10-Person Startup
 
 ## Starting architecture
 ![StartupCo Current Architecture](docs/StartupCo%20Current%20%28start%29%20Architecture.png)
-
 
 ## The problem
 
