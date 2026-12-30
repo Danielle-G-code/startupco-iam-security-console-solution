@@ -1,5 +1,7 @@
 # AWS IAM Security Remediation: Eliminating Shared Root Access for a 10-Person Startup
 
+> **Part 1 of 2 (AWS Console & SSO Baseline):** Once root access was secured manually, I automated and hardened this architecture as Infrastructure as Code in https://github.com/Danielle-G-code/startupco-iam-security-terraform
+
 ## Starting architecture
 ![StartupCo Current Architecture](docs/StartupCo%20Current%20%28start%29%20Architecture.png)
 
@@ -110,4 +112,6 @@ In the AWS IAM Console, create the `Developers`, `Operations`, `Finance`, and `A
 
 **Under IAM → Account settings**, set a 14-character minimum password policy with complexity rules and 90-day expiration. Create the 10 console-only IAM users with mandatory password reset at next sign-in and assign them to their respective groups.
 
-(Next step: Recreating this IAM architecture as Infrastructure as Code using Terraform.)
+---
+> **Next Phase (`v2` — Infrastructure as Code & Least-Privilege Hardening):** View the automated Terraform follow-up to this project in https://github.com/Danielle-G-code/startupco-iam-security-terraform, which codifies this entire IAM baseline in HCL and tightens broad AWS-managed policies into tag-scoped and bucket-scoped custom policies.
+
